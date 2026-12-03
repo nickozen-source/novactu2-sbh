@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T03:36:51-04:00",
+  "generated_at": "2026-12-03T08:20:10-04:00",
   "coordinates": {
     "latitude": 17.9,
     "longitude": -62.83
   },
   "dates": {
-    "long": "Mercredi 2 décembre 2026",
-    "short": "2 décembre 2026",
-    "day0": "Mercredi 2 décembre",
-    "day1": "Jeu. 3",
-    "day2": "Ven. 4",
-    "iso": "2026-12-02T03:36:51-04:00"
+    "long": "Jeudi 3 décembre 2026",
+    "short": "3 décembre 2026",
+    "day0": "Jeudi 3 décembre",
+    "day1": "Ven. 4",
+    "day2": "Sam. 5",
+    "iso": "2026-12-03T08:20:10-04:00"
   },
   "sources": [
     "Open-Meteo Forecast API",
@@ -18,64 +18,20 @@
     "Open-Meteo Air Quality API",
     "NOAA/AOML Sargassum Inundation Report + Journal de Saint-Barth search when reachable"
   ],
-  "weather": {
-    "temp": 28,
-    "humidity": 74,
-    "wind": 34,
-    "wind_dir": "E",
-    "icon": "⛅",
-    "condition": "Partiellement nuageux",
-    "sunrise": "06:26",
-    "sunset": "17:34",
-    "days": [
-      {
-        "date": "2026-12-02",
-        "label": "Mer. 2",
-        "full_label": "Mercredi 2 décembre",
-        "tmax": 29,
-        "tmin": 27,
-        "icon": "🌦",
-        "condition": "Pluie possible",
-        "wind": 37,
-        "rain": 57
-      },
-      {
-        "date": "2026-12-03",
-        "label": "Jeu. 3",
-        "full_label": "Jeudi 3 décembre",
-        "tmax": 28,
-        "tmin": 27,
-        "icon": "🌦",
-        "condition": "Pluie possible",
-        "wind": 36,
-        "rain": 51
-      },
-      {
-        "date": "2026-12-04",
-        "label": "Ven. 4",
-        "full_label": "Vendredi 4 décembre",
-        "tmax": 28,
-        "tmin": 26,
-        "icon": "🌦",
-        "condition": "Pluie possible",
-        "wind": 38,
-        "rain": 55
-      }
-    ]
-  },
+  "weather": null,
   "marine": {
-    "wave": 1.9,
+    "wave": 1.8,
     "period": 6,
     "direction": "E",
     "water": 29,
     "level": "Intermédiaire / Confirmé"
   },
   "air": {
-    "iqa": 12,
+    "iqa": 9,
     "label": "Bon",
-    "pm25": 11.7,
-    "pm10": 20.3,
-    "ozone": 67.0,
+    "pm25": 9.4,
+    "pm10": 16.2,
+    "ozone": 66.0,
     "dust": 0.0,
     "haze": "Aucun épisode détecté",
     "advice": "Activités extérieures libres. Idéal pour le sport et la plage."

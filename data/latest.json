@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T19:38:47-04:00",
+  "generated_at": "2026-12-08T17:47:38-04:00",
   "coordinates": {
     "latitude": 17.9,
     "longitude": -62.83
   },
   "dates": {
-    "long": "Lundi 7 décembre 2026",
-    "short": "7 décembre 2026",
-    "day0": "Lundi 7 décembre",
-    "day1": "Mar. 8",
-    "day2": "Mer. 9",
-    "iso": "2026-12-07T19:38:47-04:00"
+    "long": "Mardi 8 décembre 2026",
+    "short": "8 décembre 2026",
+    "day0": "Mardi 8 décembre",
+    "day1": "Mer. 9",
+    "day2": "Jeu. 10",
+    "iso": "2026-12-08T17:47:38-04:00"
   },
   "sources": [
     "Open-Meteo Forecast API",
@@ -19,36 +19,25 @@
     "NOAA/AOML Sargassum Inundation Report + Journal de Saint-Barth search when reachable"
   ],
   "weather": {
-    "temp": 28,
-    "humidity": 67,
-    "wind": 32,
+    "temp": 27,
+    "humidity": 72,
+    "wind": 28,
     "wind_dir": "E",
     "icon": "⛅",
     "condition": "Partiellement nuageux",
-    "sunrise": "06:29",
+    "sunrise": "06:30",
     "sunset": "17:35",
     "days": [
       {
-        "date": "2026-12-07",
-        "label": "Lun. 7",
-        "full_label": "Lundi 7 décembre",
+        "date": "2026-12-08",
+        "label": "Mar. 8",
+        "full_label": "Mardi 8 décembre",
         "tmax": 28,
         "tmin": 27,
         "icon": "⛅",
         "condition": "Partiellement nuageux",
         "wind": 34,
-        "rain": 19
-      },
-      {
-        "date": "2026-12-08",
-        "label": "Mar. 8",
-        "full_label": "Mardi 8 décembre",
-        "tmax": 27,
-        "tmin": 27,
-        "icon": "⛅",
-        "condition": "Partiellement nuageux",
-        "wind": 35,
-        "rain": 4
+        "rain": 14
       },
       {
         "date": "2026-12-09",
@@ -56,10 +45,21 @@
         "full_label": "Mercredi 9 décembre",
         "tmax": 27,
         "tmin": 26,
-        "icon": "☁️",
-        "condition": "Couvert",
-        "wind": 37,
-        "rain": 6
+        "icon": "🌦",
+        "condition": "Pluie possible",
+        "wind": 36,
+        "rain": 12
+      },
+      {
+        "date": "2026-12-10",
+        "label": "Jeu. 10",
+        "full_label": "Jeudi 10 décembre",
+        "tmax": 28,
+        "tmin": 26,
+        "icon": "⛅",
+        "condition": "Partiellement nuageux",
+        "wind": 38,
+        "rain": 27
       }
     ]
   },
@@ -71,11 +71,11 @@
     "level": "Tous niveaux"
   },
   "air": {
-    "iqa": 8,
+    "iqa": 7,
     "label": "Bon",
-    "pm25": 8.3,
-    "pm10": 14.3,
-    "ozone": 55.0,
+    "pm25": 6.7,
+    "pm10": 11.5,
+    "ozone": 56.0,
     "dust": 0.0,
     "haze": "Aucun épisode détecté",
     "advice": "Activités extérieures libres. Idéal pour le sport et la plage."

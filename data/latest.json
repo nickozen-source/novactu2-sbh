@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T20:38:41-04:00",
+  "generated_at": "2026-12-10T23:05:29-04:00",
   "coordinates": {
     "latitude": 17.9,
     "longitude": -62.83
   },
   "dates": {
-    "long": "Mercredi 9 décembre 2026",
-    "short": "9 décembre 2026",
-    "day0": "Mercredi 9 décembre",
-    "day1": "Jeu. 10",
-    "day2": "Ven. 11",
-    "iso": "2026-12-09T20:38:41-04:00"
+    "long": "Jeudi 10 décembre 2026",
+    "short": "10 décembre 2026",
+    "day0": "Jeudi 10 décembre",
+    "day1": "Ven. 11",
+    "day2": "Sam. 12",
+    "iso": "2026-12-10T23:05:29-04:00"
   },
   "sources": [
     "Open-Meteo Forecast API",
@@ -20,35 +20,24 @@
   ],
   "weather": {
     "temp": 27,
-    "humidity": 71,
-    "wind": 32,
+    "humidity": 73,
+    "wind": 33,
     "wind_dir": "E",
     "icon": "⛅",
     "condition": "Partiellement nuageux",
-    "sunrise": "06:30",
+    "sunrise": "06:31",
     "sunset": "17:36",
     "days": [
-      {
-        "date": "2026-12-09",
-        "label": "Mer. 9",
-        "full_label": "Mercredi 9 décembre",
-        "tmax": 28,
-        "tmin": 26,
-        "icon": "🌦",
-        "condition": "Pluie possible",
-        "wind": 36,
-        "rain": 14
-      },
       {
         "date": "2026-12-10",
         "label": "Jeu. 10",
         "full_label": "Jeudi 10 décembre",
-        "tmax": 27,
+        "tmax": 28,
         "tmin": 26,
         "icon": "🌦",
         "condition": "Pluie possible",
-        "wind": 35,
-        "rain": 27
+        "wind": 33,
+        "rain": 57
       },
       {
         "date": "2026-12-11",
@@ -57,25 +46,36 @@
         "tmax": 28,
         "tmin": 26,
         "icon": "🌦",
+        "condition": "Averses éparses",
+        "wind": 31,
+        "rain": 61
+      },
+      {
+        "date": "2026-12-12",
+        "label": "Sam. 12",
+        "full_label": "Samedi 12 décembre",
+        "tmax": 28,
+        "tmin": 27,
+        "icon": "🌦",
         "condition": "Pluie possible",
-        "wind": 32,
-        "rain": 47
+        "wind": 34,
+        "rain": 28
       }
     ]
   },
   "marine": {
-    "wave": 1.7,
+    "wave": 1.5,
     "period": 7,
     "direction": "E",
     "water": 29,
-    "level": "Intermédiaire / Confirmé"
+    "level": "Tous niveaux"
   },
   "air": {
-    "iqa": 7,
+    "iqa": 8,
     "label": "Bon",
-    "pm25": 6.8,
-    "pm10": 11.8,
-    "ozone": 63.0,
+    "pm25": 8.1,
+    "pm10": 13.9,
+    "ozone": 68.0,
     "dust": 0.0,
     "haze": "Aucun épisode détecté",
     "advice": "Activités extérieures libres. Idéal pour le sport et la plage."

@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T23:05:29-04:00",
+  "generated_at": "2026-12-11T23:03:44-04:00",
   "coordinates": {
     "latitude": 17.9,
     "longitude": -62.83
   },
   "dates": {
-    "long": "Jeudi 10 décembre 2026",
-    "short": "10 décembre 2026",
-    "day0": "Jeudi 10 décembre",
-    "day1": "Ven. 11",
-    "day2": "Sam. 12",
-    "iso": "2026-12-10T23:05:29-04:00"
+    "long": "Vendredi 11 décembre 2026",
+    "short": "11 décembre 2026",
+    "day0": "Vendredi 11 décembre",
+    "day1": "Sam. 12",
+    "day2": "Dim. 13",
+    "iso": "2026-12-11T23:03:44-04:00"
   },
   "sources": [
     "Open-Meteo Forecast API",
@@ -19,26 +19,15 @@
     "NOAA/AOML Sargassum Inundation Report + Journal de Saint-Barth search when reachable"
   ],
   "weather": {
-    "temp": 27,
-    "humidity": 73,
-    "wind": 33,
+    "temp": 28,
+    "humidity": 69,
+    "wind": 27,
     "wind_dir": "E",
     "icon": "⛅",
     "condition": "Partiellement nuageux",
-    "sunrise": "06:31",
+    "sunrise": "06:32",
     "sunset": "17:36",
     "days": [
-      {
-        "date": "2026-12-10",
-        "label": "Jeu. 10",
-        "full_label": "Jeudi 10 décembre",
-        "tmax": 28,
-        "tmin": 26,
-        "icon": "🌦",
-        "condition": "Pluie possible",
-        "wind": 33,
-        "rain": 57
-      },
       {
         "date": "2026-12-11",
         "label": "Ven. 11",
@@ -46,9 +35,9 @@
         "tmax": 28,
         "tmin": 26,
         "icon": "🌦",
-        "condition": "Averses éparses",
-        "wind": 31,
-        "rain": 61
+        "condition": "Pluie possible",
+        "wind": 32,
+        "rain": 87
       },
       {
         "date": "2026-12-12",
@@ -59,23 +48,34 @@
         "icon": "🌦",
         "condition": "Pluie possible",
         "wind": 34,
-        "rain": 28
+        "rain": 35
+      },
+      {
+        "date": "2026-12-13",
+        "label": "Dim. 13",
+        "full_label": "Dimanche 13 décembre",
+        "tmax": 28,
+        "tmin": 26,
+        "icon": "🌦",
+        "condition": "Pluie possible",
+        "wind": 42,
+        "rain": 57
       }
     ]
   },
   "marine": {
-    "wave": 1.5,
+    "wave": 1.4,
     "period": 7,
     "direction": "E",
     "water": 29,
     "level": "Tous niveaux"
   },
   "air": {
-    "iqa": 8,
+    "iqa": 10,
     "label": "Bon",
-    "pm25": 8.1,
-    "pm10": 13.9,
-    "ozone": 68.0,
+    "pm25": 9.7,
+    "pm10": 16.4,
+    "ozone": 60.0,
     "dust": 0.0,
     "haze": "Aucun épisode détecté",
     "advice": "Activités extérieures libres. Idéal pour le sport et la plage."

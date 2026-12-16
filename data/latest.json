@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:40:18-04:00",
+  "generated_at": "2026-12-16T15:48:39-04:00",
   "coordinates": {
     "latitude": 17.9,
     "longitude": -62.83
@@ -10,7 +10,7 @@
     "day0": "Mercredi 16 décembre",
     "day1": "Jeu. 17",
     "day2": "Ven. 18",
-    "iso": "2026-12-16T00:40:18-04:00"
+    "iso": "2026-12-16T15:48:39-04:00"
   },
   "sources": [
     "Open-Meteo Forecast API",
@@ -20,11 +20,11 @@
   ],
   "weather": {
     "temp": 27,
-    "humidity": 73,
-    "wind": 37,
+    "humidity": 72,
+    "wind": 41,
     "wind_dir": "E",
-    "icon": "⛅",
-    "condition": "Partiellement nuageux",
+    "icon": "🌦",
+    "condition": "Pluie possible",
     "sunrise": "06:34",
     "sunset": "17:38",
     "days": [
@@ -32,34 +32,34 @@
         "date": "2026-12-16",
         "label": "Mer. 16",
         "full_label": "Mercredi 16 décembre",
-        "tmax": 27,
-        "tmin": 26,
+        "tmax": 28,
+        "tmin": 25,
         "icon": "🌦",
         "condition": "Pluie possible",
         "wind": 44,
-        "rain": 96
+        "rain": 100
       },
       {
         "date": "2026-12-17",
         "label": "Jeu. 17",
         "full_label": "Jeudi 17 décembre",
-        "tmax": 28,
+        "tmax": 27,
         "tmin": 26,
         "icon": "🌦",
         "condition": "Pluie possible",
-        "wind": 42,
-        "rain": 22
+        "wind": 46,
+        "rain": 12
       },
       {
         "date": "2026-12-18",
         "label": "Ven. 18",
         "full_label": "Vendredi 18 décembre",
-        "tmax": 26,
+        "tmax": 27,
         "tmin": 25,
         "icon": "🌦",
         "condition": "Pluie possible",
-        "wind": 21,
-        "rain": 37
+        "wind": 18,
+        "rain": 29
       }
     ]
   },
@@ -71,11 +71,11 @@
     "level": "Intermédiaire / Confirmé"
   },
   "air": {
-    "iqa": 13,
+    "iqa": 15,
     "label": "Bon",
-    "pm25": 12.6,
-    "pm10": 21.5,
-    "ozone": 68.0,
+    "pm25": 15.3,
+    "pm10": 26.2,
+    "ozone": 85.0,
     "dust": 0.0,
     "haze": "Aucun épisode détecté",
     "advice": "Activités extérieures libres. Idéal pour le sport et la plage."

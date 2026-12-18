@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T12:19:07-04:00",
+  "generated_at": "2026-12-18T12:05:28-04:00",
   "coordinates": {
     "latitude": 17.9,
     "longitude": -62.83
   },
   "dates": {
-    "long": "Jeudi 17 décembre 2026",
-    "short": "17 décembre 2026",
-    "day0": "Jeudi 17 décembre",
-    "day1": "Ven. 18",
-    "day2": "Sam. 19",
-    "iso": "2026-12-17T12:19:07-04:00"
+    "long": "Vendredi 18 décembre 2026",
+    "short": "18 décembre 2026",
+    "day0": "Vendredi 18 décembre",
+    "day1": "Sam. 19",
+    "day2": "Dim. 20",
+    "iso": "2026-12-18T12:05:28-04:00"
   },
   "sources": [
     "Open-Meteo Forecast API",
@@ -19,26 +19,15 @@
     "NOAA/AOML Sargassum Inundation Report + Journal de Saint-Barth search when reachable"
   ],
   "weather": {
-    "temp": 26,
-    "humidity": 61,
-    "wind": 23,
-    "wind_dir": "NE",
-    "icon": "☁️",
-    "condition": "Couvert",
-    "sunrise": "06:35",
+    "temp": 25,
+    "humidity": 76,
+    "wind": 5,
+    "wind_dir": "SE",
+    "icon": "🌦",
+    "condition": "Pluie possible",
+    "sunrise": "06:36",
     "sunset": "17:39",
     "days": [
-      {
-        "date": "2026-12-17",
-        "label": "Jeu. 17",
-        "full_label": "Jeudi 17 décembre",
-        "tmax": 27,
-        "tmin": 26,
-        "icon": "☁️",
-        "condition": "Couvert",
-        "wind": 46,
-        "rain": 10
-      },
       {
         "date": "2026-12-18",
         "label": "Ven. 18",
@@ -47,35 +36,46 @@
         "tmin": 24,
         "icon": "🌦",
         "condition": "Pluie possible",
-        "wind": 15,
-        "rain": 29
+        "wind": 12,
+        "rain": 57
       },
       {
         "date": "2026-12-19",
         "label": "Sam. 19",
         "full_label": "Samedi 19 décembre",
-        "tmax": 27,
+        "tmax": 26,
+        "tmin": 26,
+        "icon": "⛅",
+        "condition": "Partiellement nuageux",
+        "wind": 22,
+        "rain": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "Dim. 20",
+        "full_label": "Dimanche 20 décembre",
+        "tmax": 28,
         "tmin": 25,
         "icon": "🌦",
         "condition": "Pluie possible",
-        "wind": 21,
-        "rain": 14
+        "wind": 26,
+        "rain": 59
       }
     ]
   },
   "marine": {
-    "wave": 2.6,
-    "period": 10,
+    "wave": 2.2,
+    "period": 11,
     "direction": "NE",
     "water": 28,
     "level": "Intermédiaire / Confirmé"
   },
   "air": {
-    "iqa": 13,
+    "iqa": 7,
     "label": "Bon",
-    "pm25": 13.1,
-    "pm10": 22.5,
-    "ozone": 90.0,
+    "pm25": 7.3,
+    "pm10": 12.3,
+    "ozone": 86.0,
     "dust": 0.0,
     "haze": "Aucun épisode détecté",
     "advice": "Activités extérieures libres. Idéal pour le sport et la plage."

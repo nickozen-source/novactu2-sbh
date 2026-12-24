@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T13:04:02-04:00",
+  "generated_at": "2026-12-24T13:04:22-04:00",
   "coordinates": {
     "latitude": 17.9,
     "longitude": -62.83
   },
   "dates": {
-    "long": "Mercredi 23 décembre 2026",
-    "short": "23 décembre 2026",
-    "day0": "Mercredi 23 décembre",
-    "day1": "Jeu. 24",
-    "day2": "Ven. 25",
-    "iso": "2026-12-23T13:04:02-04:00"
+    "long": "Jeudi 24 décembre 2026",
+    "short": "24 décembre 2026",
+    "day0": "Jeudi 24 décembre",
+    "day1": "Ven. 25",
+    "day2": "Sam. 26",
+    "iso": "2026-12-24T13:04:22-04:00"
   },
   "sources": [
     "Open-Meteo Forecast API",
@@ -19,63 +19,63 @@
     "NOAA/AOML Sargassum Inundation Report + Journal de Saint-Barth search when reachable"
   ],
   "weather": {
-    "temp": 27,
-    "humidity": 71,
-    "wind": 25,
-    "wind_dir": "E",
+    "temp": 26,
+    "humidity": 75,
+    "wind": 22,
+    "wind_dir": "NE",
     "icon": "⛅",
     "condition": "Partiellement nuageux",
-    "sunrise": "06:38",
+    "sunrise": "06:39",
     "sunset": "17:42",
     "days": [
-      {
-        "date": "2026-12-23",
-        "label": "Mer. 23",
-        "full_label": "Mercredi 23 décembre",
-        "tmax": 27,
-        "tmin": 27,
-        "icon": "☁️",
-        "condition": "Couvert",
-        "wind": 28,
-        "rain": 8
-      },
       {
         "date": "2026-12-24",
         "label": "Jeu. 24",
         "full_label": "Jeudi 24 décembre",
         "tmax": 27,
-        "tmin": 23,
+        "tmin": 24,
         "icon": "🌦",
-        "condition": "Pluie possible",
-        "wind": 43,
-        "rain": 63
+        "condition": "Averses éparses",
+        "wind": 34,
+        "rain": 66
       },
       {
         "date": "2026-12-25",
         "label": "Ven. 25",
         "full_label": "Vendredi 25 décembre",
-        "tmax": 27,
-        "tmin": 22,
+        "tmax": 26,
+        "tmin": 24,
         "icon": "🌦",
         "condition": "Averses éparses",
-        "wind": 34,
-        "rain": 54
+        "wind": 27,
+        "rain": 66
+      },
+      {
+        "date": "2026-12-26",
+        "label": "Sam. 26",
+        "full_label": "Samedi 26 décembre",
+        "tmax": 27,
+        "tmin": 24,
+        "icon": "🌦",
+        "condition": "Pluie possible",
+        "wind": 28,
+        "rain": 71
       }
     ]
   },
   "marine": {
     "wave": 1.3,
     "period": 8,
-    "direction": "E",
+    "direction": "NE",
     "water": 28,
     "level": "Tous niveaux"
   },
   "air": {
-    "iqa": 9,
+    "iqa": 7,
     "label": "Bon",
-    "pm25": 9.1,
-    "pm10": 15.1,
-    "ozone": 55.0,
+    "pm25": 6.6,
+    "pm10": 10.7,
+    "ozone": 50.0,
     "dust": 0.0,
     "haze": "Aucun épisode détecté",
     "advice": "Activités extérieures libres. Idéal pour le sport et la plage."
